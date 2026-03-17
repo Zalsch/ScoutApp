@@ -23,8 +23,9 @@ export async function GET() {
     `;
 
     return NextResponse.json(teams);
-  } catch (error) {
+  } catch (error: unknown) {
     console.error('Teams fetch error:', error);
-    return NextResponse.json({ error: 'Failed to fetch teams' }, { status: 500 });
+    const message = error instanceof Error ? error.message : 'Unknown error';
+    return NextResponse.json({ error: 'Failed to fetch teams', detail: message }, { status: 500 });
   }
 }

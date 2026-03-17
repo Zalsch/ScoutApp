@@ -51,8 +51,9 @@ export async function POST() {
     }
 
     return NextResponse.json({ success: true, message: `${TEAMS.length} teams seeded` });
-  } catch (error) {
+  } catch (error: unknown) {
     console.error('Seed error:', error);
-    return NextResponse.json({ error: 'Seed failed' }, { status: 500 });
+    const message = error instanceof Error ? error.message : 'Unknown error';
+    return NextResponse.json({ error: 'Seed failed', detail: message }, { status: 500 });
   }
 }
