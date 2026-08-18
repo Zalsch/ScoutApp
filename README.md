@@ -6,6 +6,10 @@ The project was developed for **Team 7840 EMONER Robotics** to simplify team sco
 
 🌐 **Live Demo:** [scout-app-brown.vercel.app](https://scout-app-brown.vercel.app)
 
+## 📸 Preview
+
+<img width="1512" height="752" alt="Screenshot 2026-08-18 at 15 49 40" src="https://github.com/user-attachments/assets/f4bf6152-031c-46f5-b6f1-0960412735e9" />
+
 ## ✨ Features
 
 * 🔎 Search teams by team number or name
